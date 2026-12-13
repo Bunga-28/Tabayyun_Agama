@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabayyunHub — Cek Konteks, Ayat &amp; Sanad Hadis Video Keislaman</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Amiri (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+          colors: {
+            sand: {
+              50: '#FAF8F5',
+              100: '#F4EFE8',
+              200: '#E8DFD3',
+            },
+            sage: {
+              900: '#0F4C4C',
+              800: '#135E5E',
+              700: '#0F766E',
+              600: '#0D9488',
+              100: '#CCFBF1',
+              50: '#F0FDFA',
+            },
+            amberwarm: {
+              700: '#B45309',
+              600: '#D97706',
+              500: '#F59E0B',
+              100: '#FEF3C7',
+              50: '#FFFBEB',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #292524;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(204, 251, 241, 0.55) 0px, transparent 50%),
+        radial-gradient(at 100% 15%, rgba(254, 243, 199, 0.55) 0px, transparent 50%);
+      background-attachment: fixed;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-reveal {
+      animation: fadeSlideUp 0.35s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sage-100 selection:text-sage-900">
+
+  <!-- ==================== FLOATING GLASS NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 px-4 sm:px-6 pt-3">
+    <nav class="max-w-6xl mx-auto bg-white/85 backdrop-blur-md border border-sand-200/80 rounded-full px-4 sm:px-6 py-3 shadow-sm flex items-center justify-between gap-4">
+      <a href="#analyzer" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-sage-900 to-sage-700 text-white flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+          <i data-lucide="compass" class="w-5 h-5 text-amberwarm-100"></i>
+        </div>
+        <div>
+          <span class="font-extrabold text-base sm:text-lg tracking-tight text-sage-900">Tabayyun<span class="text-amberwarm-600">Hub</span></span>
+          <span class="hidden md:inline-block text-[11px] font-medium text-stone-500 ml-2 pl-2 border-l border-sand-200">
+            Cek Konteks &amp; Dalil Video Keislaman
+          </span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-6 text-xs font-bold text-stone-600">
+        <a href="#analyzer" class="hover:text-sage-800 transition-colors">Cek Link Video</a>
+        <a href="#workflow-guide" class="hover:text-sage-800 transition-colors">4 Langkah Tabayyun</a>
+        <a href="#archive" class="hover:text-sage-800 transition-colors">Arsip Studi Kasus</a>
+        <a href="#dalil-foundation" class="hover:text-sage-800 transition-colors">Landasan Dalil</a>
+      </div>
+
+      <a href="#analyzer" class="px-4 py-2 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs font-bold transition-colors shadow-xs">
+        Mulai Cek Video
+      </a>
+    </nav>
+  </header>
+
+  <!-- ==================== 1. HERO & UNIVERSAL LINK TABAYYUN CHECKER ==================== -->
+  <main class="flex-1">
+    <section id="analyzer" class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-12">
+      <!-- Research Attribution Pill & Headline -->
+      <div class="text-center max-w-3xl mx-auto mb-9">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-sand-200 shadow-2xs text-xs font-semibold text-sage-800 mb-4">
+          <span class="w-2 h-2 rounded-full bg-amberwarm-500"></span>
+          <span>Riset Literasi Keagamaan Digital • Bunga Reswara Ovilza • Teknik Komputer UNAND</span>
+        </div>
+
+        <h1 class="font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sage-900 tracking-tight leading-[1.18]">
+          Tempel Link Video Viral, Langsung Cek <span class="text-transparent bg-clip-text bg-gradient-to-r from-sage-700 to-amberwarm-600">Pembahasan, Ayat &amp; Sanad Hadisnya.</span>
+        </h1>
+
+        <p class="text-stone-600 text-sm sm:text-base lg:text-lg mt-4 leading-relaxed max-w-2xl mx-auto">
+          Mendapat potongan ceramah atau kajian keislaman apa pun—fikih ibadah, akidah, muamalah, adab, keluarga, tafsir, atau hadis—dari TikTok, YouTube Shorts, Instagram Reels, atau WhatsApp? Tempel link-nya di bawah untuk membedah pembahasan utuh beserta <strong>dalil Al-Qur'an, sanad hadis, dan rujukan ulama</strong>.
+        </p>
+      </div>
+
+      <!-- Main Interactive Link Checker Card -->
+      <div class="bg-white/95 border border-sand-200 rounded-3xl p-5 sm:p-8 lg:p-10 shadow-lg shadow-stone-200/50">
+        <form id="tabayyun-form" class="space-y-5">
+          <!-- Video Link Input -->
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <label for="video-url-input" class="text-xs font-bold uppercase tracking-wider text-sage-800 flex items-center gap-1.5">
+                <i data-lucide="link-2" class="w-4 h-4 text-sage-700"></i>
+                <span>Tautan (Link) Video dari Aplikasi Mana Pun</span>
+              </label>
+              <div id="detected-platform-pill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sand-100 text-stone-600 text-xs font-bold transition-all">
+                <i data-lucide="globe" class="w-3.5 h-3.5 text-sage-700"></i>
+                <span id="detected-platform-text">Mendukung TikTok, YouTube, Instagram, Facebook, X, WhatsApp &amp; Web</span>
+              </div>
+            </div>
+
+            <div class="relative flex items-center">
+              <input
+                id="video-url-input"
+                type="url"
+                required
+                placeholder="Tempel link video di sini (misal: https://www.tiktok.com/@akun/video/... atau https://youtube.com/shorts/...)"
+                class="w-full pl-5 pr-24 py-4 rounded-2xl bg-sand-50/80 border-2 border-sand-200 focus:bg-white focus:border-sage-700 focus:ring-4 focus:ring-sage-700/10 text-stone-800 placeholder-stone-400 text-sm sm:text-base transition-all focus:outline-none"
+              />
+              <button
+                type="button"
+                id="clear-url-btn"
+                class="hidden absolute right-3 px-3 py-1.5 rounded-xl bg-sand-200/70 hover:bg-sand-200 text-stone-600 text-xs font-bold transition-colors"
+              >
+                Hapus
+              </button>
+            </div>
+            <p id="url-slug-preview" class="hidden text-xs text-sage-700 font-medium mt-2 pl-2 flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i>
+              <span id="url-slug-text"></span>
+            </p>
+          </div>
+
+          <!-- Optional Topic / Caption Box for Any Islamic Subject -->
+          <div class="bg-sand-50/70 border border-sand-200 rounded-2xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <label for="claim-input" class="text-xs font-bold uppercase tracking-wider text-stone-600 flex items-center gap-1.5">
+                <i data-lucide="message-square-quote" class="w-4 h-4 text-amberwarm-600"></i>
+                <span>Judul / Kutipan Isi Video (Bebas Semua Materi Keislaman)</span>
+              </label>
+              <span class="text-[11px] font-medium text-stone-500">Opsional: isi topik/kutipan apa saja (fikih, akidah, muamalah, adab, keluarga, dsb.)</span>
+            </div>
+            <textarea
+              id="claim-input"
+              rows="2"
+              placeholder="Contoh: hukum qunut subuh, hadis keutamaan sedekah subuh, hukum paylater/kredit, adab kepada orang tua, atau kutipan ayat/hadis di dalam video..."
+              class="w-full px-4 py-3 rounded-xl bg-white border border-sand-200 focus:border-sage-700 focus:ring-4 focus:ring-sage-700/10 text-stone-800 placeholder-stone-400 text-sm transition-all focus:outline-none leading-relaxed"
+            ></textarea>
+          </div>
+
+          <!-- Quick Demo Chips & Submit CTA -->
+          <div class="pt-1 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-semibold text-stone-500 mr-1">Uji coba cepat:</span>
+              <button
+                type="button"
+                data-url="https://www.tiktok.com/@kajian.singkat/video/7428910234812-salat-batal-tanpa-melafalkan-niat-lisan"
+                data-claim="Potongan video TikTok 20 detik menyebut salat seseorang otomatis batal apabila tidak melafalkan niat secara lisan sebelum takbir."
+                class="sample-chip px-3.5 py-2 rounded-full bg-sand-100 hover:bg-sage-100 text-stone-700 hover:text-sage-900 text-xs font-semibold transition-colors flex items-center gap-1.5"
+              >
+                <i data-lucide="play-circle" class="w-3.5 h-3.5 text-sage-700"></i>
+                <span>TikTok: Niat Salat Lisan</span>
+              </button>
+              <button
+                type="button"
+                data-url="https://www.instagram.com/reel/C9xK2Lp81mQ-hadis-keutamaan-sedekah-subuh-dan-balasan-700-kali/"
+                data-claim="Instagram Reels membahas keutamaan sedekah subuh didoakan dua malaikat dan dalil balasan sedekah berlipat ganda."
+                class="sample-chip px-3.5 py-2 rounded-full bg-sand-100 hover:bg-sage-100 text-stone-700 hover:text-sage-900 text-xs font-semibold transition-colors flex items-center gap-1.5"
+              >
+                <i data-lucide="play-circle" class="w-3.5 h-3.5 text-amberwarm-600"></i>
+                <span>Reels: Sedekah Subuh</span>
+              </button>
+              <button
+                type="button"
+                data-url="https://youtube.com/shorts/8kLmN2pQ9xR?feature=share&topic=hukum-paylater-dan-transaksi-digital-dalam-islam"
+                data-claim="YouTube Shorts 30 detik berjudul 'HUKUM TERBARU! Semua transaksi digital dan paylater otomatis riba besar tanpa pengecualian!'"
+                class="sample-chip px-3.5 py-2 rounded-full bg-sand-100 hover:bg-sage-100 text-stone-700 hover:text-sage-900 text-xs font-semibold transition-colors flex items-center gap-1.5"
+              >
+                <i data-lucide="play-circle" class="w-3.5 h-3.5 text-rose-600"></i>
+                <span>Shorts: Muamalah Digital</span>
+              </button>
+            </div>
+
+            <button
+              id="submit-tabayyun-btn"
+              type="submit"
+              class="shrink-0 px-7 py-4 rounded-full bg-gradient-to-r from-sage-900 to-sage-700 hover:from-sage-900 hover:to-sage-800 disabled:opacity-60 text-white font-bold text-sm sm:text-base shadow-md shadow-sage-900/15 transition-all flex items-center justify-center gap-2.5"
+            >
+              <i data-lucide="search-check" class="w-5 h-5 text-amberwarm-100"></i>
+              <span>Cek Pembahasan &amp; Dalil Video</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- ==================== 4-STEP INTERACTIVE WORKSPACE RESULTS ==================== -->
+        <div id="workspace-container" class="mt-8 pt-8 border-t border-sand-200">
+          <!-- Topic Summary Card + 5-Second Pause Button -->
+          <div class="mb-6 bg-gradient-to-br from-sand-50 to-white border border-sand-200 rounded-3xl p-5 sm:p-6 shadow-2xs">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span id="result-status-badge" class="px-3.5 py-1 rounded-full text-xs font-extrabold bg-amberwarm-100 text-amberwarm-700">
+                    Siap Membedah Link Video
+                  </span>
+                  <span id="result-source-meta" class="text-xs text-stone-500 font-semibold">
+                    Tempel link TikTok, YouTube, Instagram, atau media sosial lain di atas
+                  </span>
+                </div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-sage-700 pt-1">Pembahasan Utama di Dalam Video:</p>
+                <h2 id="result-headline" class="font-extrabold text-base sm:text-xl text-sage-900 leading-snug">
+                  Tempel tautan video keislaman apa pun di atas atau klik salah satu tombol "Uji coba cepat" untuk melihat pembahasan lengkap, ayat Al-Qur'an, dan sanad hadisnya.
+                </h2>
+              </div>
+
+              <!-- Interactive 5-Second Emotional Pause Trigger -->
+              <button
+                id="open-pause-modal-btn"
+                type="button"
+                class="shrink-0 self-start lg:self-center px-4 py-2.5 rounded-full bg-white hover:bg-amberwarm-50 border border-amberwarm-500/40 text-amberwarm-700 font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 shadow-2xs"
+              >
+                <span class="w-2.5 h-2.5 rounded-full bg-amberwarm-500 animate-ping"></span>
+                <span>Latihan Jeda 5 Detik</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Loading Indicator -->
+          <div id="workspace-loading" class="hidden py-14 text-center">
+            <div class="w-12 h-12 rounded-full border-4 border-sage-100 border-t-sage-700 animate-spin mx-auto mb-3"></div>
+            <p class="font-bold text-sage-900 text-base">Membedah Pembahasan, Ayat Al-Qur'an &amp; Sanad Hadis...</p>
+            <p class="text-stone-500 text-xs sm:text-sm mt-1">Menyusun konteks utuh dan memverifikasi rujukan keislaman sesuai 4 Langkah Digital Tabayyun.</p>
+          </div>
+
+          <!-- 4-Step Navigation Tabs -->
+          <div id="steps-tabs-bar" class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 mb-6">
+            <button type="button" data-step-tab="1" class="step-tab active text-left p-3.5 rounded-2xl border-2 border-sage-700 bg-sage-50/90 transition-all">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-sage-700">Langkah 1</span>
+                <span class="w-2 h-2 rounded-full bg-sage-700"></span>
+              </div>
+              <p class="font-bold text-xs sm:text-sm text-sage-900 line-clamp-1">Jeda &amp; Emosi Clickbait</p>
+            </button>
+
+            <button type="button" data-step-tab="2" class="step-tab text-left p-3.5 rounded-2xl border border-sand-200 bg-white hover:border-sage-600 transition-all">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-stone-400">Langkah 2</span>
+              </div>
+              <p class="font-bold text-xs sm:text-sm text-stone-700 line-clamp-1">Identitas &amp; Ilmu Dai</p>
+            </button>
+
+            <button type="button" data-step-tab="3" class="step-tab text-left p-3.5 rounded-2xl border border-sand-200 bg-white hover:border-sage-600 transition-all">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-stone-400">Langkah 3</span>
+              </div>
+              <p class="font-bold text-xs sm:text-sm text-stone-700 line-clamp-1">Kajian Lengkap &amp; Konteks</p>
+            </button>
+
+            <button type="button" data-step-tab="4" class="step-tab text-left p-3.5 rounded-2xl border border-sand-200 bg-white hover:border-sage-600 transition-all">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-stone-400">Langkah 4</span>
+              </div>
+              <p class="font-bold text-xs sm:text-sm text-stone-700 line-clamp-1">Verifikasi Ayat &amp; Hadis</p>
+            </button>
+          </div>
+
+          <!-- 4-Step Content Panels -->
+          <div id="steps-panels-wrapper">
+            <!-- PANEL 1 -->
+            <div id="step-panel-1" class="step-panel animate-reveal bg-sand-50/70 border border-sand-200 rounded-3xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-sand-200">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-amberwarm-700">Langkah 1 dari 4</span>
+                  <h3 class="font-bold text-lg sm:text-xl text-sage-900 mt-0.5">Jeda &amp; Kendalikan Emosi Saat Melihat Judul Clickbait</h3>
+                </div>
+                <span class="self-start sm:self-center px-3.5 py-1 rounded-full text-xs font-bold bg-amberwarm-100 text-amberwarm-700">
+                  Waspada Pemicu Emosi
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                  <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Analisis Framing &amp; Clickbait Video</p>
+                    <p id="step1-analysis" class="text-stone-800 text-sm sm:text-[15px] leading-relaxed">
+                      Potongan video pendek di media sosial sering memakai kalimat mutlak ("pasti batal", "dosa tak terampuni") atau musik latar sedih/tegang untuk memancing rasa takut dan FOMO agar penonton langsung menekan tombol bagikan sebelum memeriksa isinya.
+                    </p>
+                  </div>
+
+                  <div class="bg-amberwarm-50/80 rounded-2xl p-4 sm:p-5 border border-amberwarm-500/30">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amberwarm-700 mb-1">Jebakan Bias Psikologis (Social Proof)</p>
+                    <p id="step1-bias" class="text-stone-700 text-sm leading-relaxed">
+                      Ribuan <em>likes</em> dan komentar setuju bukan ukuran kebenaran dalil—algoritma hanya menghitung tingkat kehebohan (<em>engagement</em>).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-sand-200 flex flex-col justify-between">
+                  <div>
+                    <h4 class="font-bold text-sm text-sage-900 mb-2">Tindakan Praktis Langkah 1:</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-stone-600">
+                      <li class="flex items-start gap-2">
+                        <span class="text-sage-700 font-bold">✓</span>
+                        <span>Tahan jari untuk tidak langsung meneruskan link video ke grup WhatsApp keluarga.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sage-700 font-bold">✓</span>
+                        <span>Pisahkan antara <strong>fakta hukum agama</strong> dengan <strong>dramatisasi judul/musik</strong> penyunting klip.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="mt-5 pt-4 border-t border-sand-100 flex justify-end">
+                    <button type="button" onclick="switchStepTab(2)" class="px-4 py-2 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs font-bold transition-colors">
+                      Lanjut ke Langkah 2 →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 2 -->
+            <div id="step-panel-2" class="step-panel hidden animate-reveal bg-sand-50/70 border border-sand-200 rounded-3xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-sand-200">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Langkah 2 dari 4</span>
+                  <h3 class="font-bold text-lg sm:text-xl text-sage-900 mt-0.5">Cek Identitas &amp; Kompetensi Keilmuan Penceramah</h3>
+                </div>
+                <span class="self-start sm:self-center px-3.5 py-1 rounded-full text-xs font-bold bg-sage-100 text-sage-800">
+                  Anti Authority Bias
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                  <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Evaluasi Sumber &amp; Kualifikasi Penyampai</p>
+                    <p id="step2-analysis" class="text-stone-800 text-sm sm:text-[15px] leading-relaxed">
+                      Banyak link video pendek diunggah ulang oleh akun pemotong klip (<em>clipper</em>) tanpa mencantumkan kanal resmi sang ustaz. Dalam tradisi keilmuan Islam, kejelasan sanad guru dan bidang keahlian (fikih, hadis, tafsir) sangat menentukan bobot pendapat.
+                    </p>
+                  </div>
+
+                  <div class="bg-sage-50 rounded-2xl p-4 sm:p-5 border border-sage-700/20">
+                    <p class="text-xs font-bold uppercase tracking-wider text-sage-800 mb-1">Peringatan Authority Bias</p>
+                    <p id="step2-bias" class="text-stone-700 text-sm leading-relaxed">
+                      Penampilan rapi, sorban, peci, atau intonasi suara yang tegas tidak otomatis menjamin ketepatan kutipan hukum. Pastikan sumber aslinya merujuk pada kajian yang kredibel.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-sand-200 flex flex-col justify-between">
+                  <div>
+                    <h4 class="font-bold text-sm text-sage-900 mb-2">Cara Cek Cepat Akun &amp; Penceramah:</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-stone-600">
+                      <li class="flex items-start gap-2">
+                        <span class="text-sage-700 font-bold">✓</span>
+                        <span>Periksa apakah link berasal dari kanal resmi penceramah/lembaga atau akun <em>reposter</em> anonim.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sage-700 font-bold">✓</span>
+                        <span>Pastikan topik yang dibahas sesuai dengan latar keilmuan penyampainya.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="mt-5 pt-4 border-t border-sand-100 flex items-center justify-between">
+                    <button type="button" onclick="switchStepTab(1)" class="text-xs font-bold text-stone-500 hover:text-sage-800">
+                      ← Langkah 1
+                    </button>
+                    <button type="button" onclick="switchStepTab(3)" class="px-4 py-2 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs font-bold transition-colors">
+                      Lanjut ke Langkah 3 →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 3 -->
+            <div id="step-panel-3" class="step-panel hidden animate-reveal bg-sand-50/70 border border-sand-200 rounded-3xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-sand-200">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Langkah 3 dari 4</span>
+                  <h3 class="font-bold text-lg sm:text-xl text-sage-900 mt-0.5">Telusuri Video Kajian Lengkap &amp; Konteks Utuh</h3>
+                </div>
+                <span class="self-start sm:self-center px-3.5 py-1 rounded-full text-xs font-bold bg-sage-100 text-sage-800">
+                  Anti Clip Culture
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                  <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Pembahasan &amp; Konteks Utuh yang Sering Terpotong</p>
+                    <p id="step3-context" class="text-stone-800 text-sm sm:text-[15px] leading-relaxed">
+                      Klip berdurasi 15–60 detik hampir selalu memotong bagian mukadimah, syarat berlakunya hukum, serta pengecualian kasus. Akibatnya, penjelasan yang seharusnya bersifat kasuistik terdengar seperti vonis umum bagi semua orang.
+                    </p>
+                  </div>
+
+                  <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <p class="text-xs font-bold text-sage-800">Kata Kunci Penelusuran Kajian Lengkap:</p>
+                      <p id="step3-search-query" class="text-xs sm:text-sm text-stone-600 font-medium mt-0.5">
+                        "kajian lengkap pembahasan fikih dan perbedaan mazhab"
+                      </p>
+                    </div>
+                    <a
+                      id="step3-youtube-link"
+                      href="https://www.youtube.com/results?search_query=kajian+lengkap+tabayyun+fikih"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="shrink-0 px-4 py-2.5 rounded-full bg-sage-100 hover:bg-sage-800 text-sage-900 hover:text-white text-xs font-bold transition-colors text-center flex items-center justify-center gap-1.5"
+                    >
+                      <span>Cari Kajian Lengkap di YouTube</span>
+                      <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-sand-200 flex flex-col justify-between">
+                  <div>
+                    <h4 class="font-bold text-sm text-sage-900 mb-2">Ciri Video Sudah Dipotong Konteksnya:</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-stone-600">
+                      <li class="flex items-start gap-2">
+                        <span class="text-amberwarm-600 font-bold">•</span>
+                        <span>Kalimat dimulai langsung di tengah-tengah argumen tanpa pendahuluan masalah.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-amberwarm-600 font-bold">•</span>
+                        <span>Ada potongan <em>jump-cut</em> tepat sebelum penceramah menyebut pengecualian atau pendapat mazhab lain.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="mt-5 pt-4 border-t border-sand-100 flex items-center justify-between">
+                    <button type="button" onclick="switchStepTab(2)" class="text-xs font-bold text-stone-500 hover:text-sage-800">
+                      ← Langkah 2
+                    </button>
+                    <button type="button" onclick="switchStepTab(4)" class="px-4 py-2 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs font-bold transition-colors">
+                      Lanjut ke Langkah 4 →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PANEL 4: DALIL AL-QUR'AN, HADIS, SANAD & RUJUKAN ULAMA -->
+            <div id="step-panel-4" class="step-panel hidden animate-reveal bg-sand-50/70 border border-sand-200 rounded-3xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-sand-200">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Langkah 4 dari 4</span>
+                  <h3 class="font-bold text-lg sm:text-xl text-sage-900 mt-0.5">Verifikasi Ayat, Sanad Hadis &amp; Rujukan Ulama Tepercaya</h3>
+                </div>
+                <span id="step4-sanad-badge" class="self-start sm:self-center px-3.5 py-1 rounded-full text-xs font-bold bg-sage-100 text-sage-800">
+                  Verifikasi Dalil &amp; Mazhab
+                </span>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Arabic Dalil / Hadith Highlight Card -->
+                <div id="step4-arabic-box" class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                    <p class="text-[11px] font-extrabold uppercase tracking-wider text-amberwarm-700">Teks Arab Ayat / Hadis Rujukan</p>
+                    <span id="step4-dalil-source-label" class="text-[11px] font-semibold text-sage-800 bg-sage-50 px-2.5 py-0.5 rounded-full">
+                      QS. Al-Hujurat [49]: 6
+                    </span>
+                  </div>
+                  <p id="step4-arabic-text" dir="rtl" class="font-arabic text-xl sm:text-2xl text-right leading-loose text-sage-900">
+                    يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ جَآءَكُمْ فَاسِقٌۢ بِنَبَاٍ فَتَبَيَّنُوْٓا اَنْ تُصِيْبُوْا قَوْمًاۢ بِجَهَالَةٍ
+                  </p>
+                  <p id="step4-translation-text" class="text-xs sm:text-sm text-stone-600 italic mt-2 pt-2 border-t border-sand-100">
+                    “Wahai orang-orang yang beriman! Jika seseorang yang fasik datang kepadamu membawa suatu berita, maka telitilah kebenarannya (tabayyun), agar kamu tidak mencelakakan suatu kaum karena kecerobohan.” (QS. Al-Hujurat [49]: 6)
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200">
+                    <p class="text-xs font-bold uppercase tracking-wider text-sage-800 mb-1.5">Detail Dalil Al-Qur'an, Hadis &amp; Status Sanad</p>
+                    <p id="step4-dalil" class="text-stone-800 text-sm leading-relaxed">
+                      Pastikan setiap kutipan yang diawali "Rasulullah bersabda..." memiliki kejelasan perawi (seperti Bukhari, Muslim, Abu Dawud) dan derajat hadisnya (Sahih, Hasan, Dhaif, atau Maudhu').
+                    </p>
+                  </div>
+
+                  <div class="bg-amberwarm-50/80 rounded-2xl p-4 sm:p-5 border border-amberwarm-500/30">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amberwarm-700 mb-1.5">Rujukan Ulama, Kitab &amp; Perspektif Mazhab</p>
+                    <p id="step4-scholarly" class="text-stone-800 text-sm leading-relaxed">
+                      Perbedaan pendapat dalam cabang fikih (<em>furu'iyah</em>) adalah rahmat dan kekayaan khazanah Islam. Rujuk kitab mu'tabar atau fatwa lembaga resmi (MUI, Tarjih Muhammadiyah, Bahtsul Masail NU) untuk kepastian hukum.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Polite WhatsApp Share Box -->
+                <div class="bg-white rounded-2xl p-4 sm:p-5 border border-sand-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-bold text-sage-900">Siap Meluruskan Informasi di Grup Keluarga?</p>
+                    <p class="text-xs text-stone-500 mt-0.5">Salin penjelasan santun, menyejukkan, dan berbasis dalil untuk dibagikan ulang ke WhatsApp.</p>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="switchStepTab(3)" class="px-3.5 py-2 rounded-full text-xs font-bold text-stone-500 hover:bg-sand-100">
+                      ← Kembali
+                    </button>
+                    <button
+                      id="copy-wa-summary-btn"
+                      type="button"
+                      class="px-5 py-2.5 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs sm:text-sm font-bold transition-all flex items-center gap-2 shadow-sm"
+                    >
+                      <i data-lucide="copy" class="w-4 h-4 text-amberwarm-100"></i>
+                      <span>Salin Penjelasan Santun untuk WhatsApp</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 4 LANGKAH DIGITAL TABAYYUN WORKFLOW ==================== -->
+    <section id="workflow-guide" class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Panduan Praktis Publik</span>
+          <h2 class="font-extrabold text-2xl sm:text-3xl text-sage-900 mt-1">4 Langkah Digital Tabayyun Workflow</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-stone-600 max-w-md">
+          Gunakan keempat langkah ini sebagai saringan mandiri sebelum memercayai, mengomentari, atau meneruskan video ceramah yang viral di media sosial.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white/90 border border-sand-200 rounded-3xl p-5 shadow-2xs">
+          <div class="w-9 h-9 rounded-2xl bg-amberwarm-100 text-amberwarm-700 font-extrabold text-sm flex items-center justify-center mb-3">1</div>
+          <h3 class="font-bold text-base text-sage-900 mb-1.5">Jeda &amp; Kendalikan Emosi</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Jangan terburu-buru percaya atau membagikan video hanya karena judul <em>clickbait</em>, musik sedih, atau jutaan <em>likes</em>.
+          </p>
+        </div>
+
+        <div class="bg-white/90 border border-sand-200 rounded-3xl p-5 shadow-2xs">
+          <div class="w-9 h-9 rounded-2xl bg-sage-100 text-sage-900 font-extrabold text-sm flex items-center justify-center mb-3">2</div>
+          <h3 class="font-bold text-base text-sage-900 mb-1.5">Cek Identitas &amp; Ilmu Dai</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Pastikan siapa penceramahnya, kompetensi keilmuannya, dan apakah akun pengunggah merupakan kanal resmi atau sekadar pemotong klip.
+          </p>
+        </div>
+
+        <div class="bg-white/90 border border-sand-200 rounded-3xl p-5 shadow-2xs">
+          <div class="w-9 h-9 rounded-2xl bg-sage-100 text-sage-900 font-extrabold text-sm flex items-center justify-center mb-3">3</div>
+          <h3 class="font-bold text-base text-sage-900 mb-1.5">Cari Video Kajian Lengkap</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Telusuri versi kajian berdurasi penuh agar tidak terjebak potongan 15–60 detik yang menghilangkan syarat dan pengecualian hukum.
+          </p>
+        </div>
+
+        <div class="bg-white/90 border border-sand-200 rounded-3xl p-5 shadow-2xs">
+          <div class="w-9 h-9 rounded-2xl bg-amberwarm-100 text-amberwarm-700 font-extrabold text-sm flex items-center justify-center mb-3">4</div>
+          <h3 class="font-bold text-base text-sage-900 mb-1.5">Cocokkan Ayat &amp; Sanad Hadis</h3>
+          <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Verifikasi teks ayat Al-Qur'an, perawi serta derajat sanad hadis, dan bandingkan rujukan kitab atau pandangan mazhab secara adil.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ARSIP STUDI KASUS & RUJUKAN ==================== -->
+    <section id="archive" class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-sage-700">Contoh Bedah Kasus</span>
+          <h2 class="font-extrabold text-2xl sm:text-3xl text-sage-900 mt-1">Arsip Kasus &amp; Rujukan Lintas Topik</h2>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input
+            id="archive-search-input"
+            type="text"
+            placeholder="Cari topik (niat salat, sedekah, muamalah)..."
+            class="px-4 py-2.5 rounded-full bg-white border border-sand-200 focus:border-sage-700 focus:outline-none text-xs sm:text-sm text-stone-800 w-full sm:w-64"
+          />
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-archive-cat="Semua" class="archive-filter-btn active px-3.5 py-2 rounded-full bg-sage-900 text-white text-xs font-bold transition-colors">Semua</button>
+            <button type="button" data-archive-cat="Beda Pendapat Mazhab" class="archive-filter-btn px-3.5 py-2 rounded-full bg-white border border-sand-200 text-stone-600 hover:border-sage-700 text-xs font-bold transition-colors">Mazhab</button>
+            <button type="button" data-archive-cat="Potongan Konteks" class="archive-filter-btn px-3.5 py-2 rounded-full bg-white border border-sand-200 text-stone-600 hover:border-sage-700 text-xs font-bold transition-colors">Konteks</button>
+            <button type="button" data-archive-cat="Sanad Lemah / Palsu" class="archive-filter-btn px-3.5 py-2 rounded-full bg-white border border-sand-200 text-stone-600 hover:border-sage-700 text-xs font-bold transition-colors">Cek Sanad</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="archive-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- ==================== 4. LANDASAN DALIL TABAYYUN ==================== -->
+    <section id="dalil-foundation" class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-16">
+      <div class="bg-sage-900 text-white rounded-3xl p-6 sm:p-10 shadow-lg">
+        <div class="max-w-2xl mb-8">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-amberwarm-100">Fondasi Normatif Islam</span>
+          <h2 class="font-extrabold text-2xl sm:text-3xl mt-1">Landasan Al-Qur'an &amp; Hadis tentang Tabayyun</h2>
+          <p class="text-sage-100/85 text-xs sm:text-sm mt-2 leading-relaxed">
+            Etika menerima, memverifikasi, dan menyebarkan informasi keagamaan di ruang digital berakar kuat pada tuntunan wahyu dan sunnah Nabi SAW.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-amberwarm-500/20 text-amberwarm-100 text-[11px] font-bold mb-3">
+                QS. Al-Hujurat [49]: 6
+              </span>
+              <p dir="rtl" class="font-arabic text-xl text-right leading-loose text-white mb-3">
+                يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ جَآءَكُمْ فَاسِقٌۢ بِنَبَاٍ فَتَبَيَّنُوْٓا اَنْ تُصِيْبُوْا قَوْمًاۢ بِجَهَالَةٍ فَتُصْبِحُوْا عَلٰى مَا فَعَلْتُمْ نٰدِمِيْنَ
+              </p>
+            </div>
+            <p class="text-xs text-sage-100/90 leading-relaxed pt-3 border-t border-white/10">
+              “Wahai orang-orang yang beriman! Jika seseorang yang fasik datang kepadamu membawa suatu berita, maka telitilah kebenarannya (tabayyun), agar kamu tidak mencelakakan suatu kaum karena kecerobohan...”
+            </p>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-amberwarm-500/20 text-amberwarm-100 text-[11px] font-bold mb-3">
+                QS. Al-Isra' [17]: 36
+              </span>
+              <p dir="rtl" class="font-arabic text-xl text-right leading-loose text-white mb-3">
+                وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهٖ عِلْمٌ ۗاِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ اُولٰۤىِٕكَ كَانَ عَنْهُ مَسْـُّوْلًا
+              </p>
+            </div>
+            <p class="text-xs text-sage-100/90 leading-relaxed pt-3 border-t border-white/10">
+              “Dan janganlah kamu mengikuti sesuatu yang tidak kamu ketahui pengetahuannya. Sungguh, pendengaran, penglihatan, dan hati nurani, semuanya itu akan diminta pertanggungjawabannya.”
+            </p>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-amberwarm-500/20 text-amberwarm-100 text-[11px] font-bold mb-3">
+                HR. Muslim No. 5
+              </span>
+              <p dir="rtl" class="font-arabic text-2xl text-right leading-loose text-white mb-3">
+                كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
+              </p>
+            </div>
+            <p class="text-xs text-sage-100/90 leading-relaxed pt-3 border-t border-white/10">
+              “Cukuplah seseorang dikatakan berdusta apabila ia menceritakan (menyampaikan kembali) setiap apa yang ia dengar tanpa memeriksa kebenarannya.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-sage-900 text-white py-10 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sage-100/80">
+      <div class="flex items-center gap-2">
+        <span class="font-extrabold text-white text-sm">Tabayyun<span class="text-amberwarm-500">Hub</span></span>
+        <span>• Literasi Keagamaan Digital untuk Masyarakat</span>
+      </div>
+      <p class="text-center sm:text-right">
+        Dikembangkan dari Penelitian <strong>Bunga Reswara Ovilza</strong> (2611512015) • Departemen Teknik Komputer, Fakultas Teknologi Informasi, Universitas Andalas (2026).
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== 5-SECOND EMOTIONAL PAUSE MODAL ==================== -->
+  <div id="pause-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-950/60 backdrop-blur-xs p-4">
+    <div class="bg-white border border-sand-200 rounded-3xl max-w-md w-full p-6 sm:p-7 text-center shadow-2xl animate-reveal">
+      <div class="w-16 h-16 rounded-full bg-amberwarm-100 text-amberwarm-700 font-extrabold text-2xl flex items-center justify-center mx-auto mb-4">
+        <span id="pause-countdown-number">5</span>
+      </div>
+      <h3 class="font-extrabold text-xl text-sage-900">Jeda Sejenak Sebelum Percaya &amp; Share</h3>
+      <p id="pause-modal-guide" class="text-stone-600 text-sm mt-2 leading-relaxed">
+        Tarik napas perlahan. Tanyakan pada diri sendiri: apakah video ini memancing rasa takut/marah, dan apakah saya sudah mengecek dalil serta konteks utuhnya?
+      </p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <button
+          id="close-pause-modal-btn"
+          type="button"
+          class="px-5 py-2.5 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs sm:text-sm font-bold transition-colors"
+        >
+          Saya Siap Tabayyun dengan Tenang
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div
+    id="toast-notification"
+    class="fixed bottom-5 right-5 z-50 bg-sage-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-white/15 flex items-center gap-2.5 text-xs sm:text-sm font-semibold opacity-0 pointer-events-none translate-y-2 transition-all duration-300"
+  >
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-amberwarm-400 shrink-0"></i>
+    <span id="toast-message">Berhasil!</span>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // 1. CURATED CASE ARCHIVE DATA (DIVERSE ISLAMIC TOPICS WITH ARABIC DALIL & SANAD)
+    const curatedCases = [
+      {
+        id: 1,
+        category: "Beda Pendapat Mazhab",
+        platform: "TikTok • Klip 20 Detik",
+        sampleUrl: "https://www.tiktok.com/@kajian.singkat/video/7428910234812-salat-batal-tanpa-melafalkan-niat-lisan",
+        title: "“Salat seseorang batal jika tidak melafalkan niat secara lisan sebelum takbir”",
+        summary: "Potongan video 20 detik memutus penjelasan penceramah yang sebenarnya sedang membandingkan pendapat antar-mazhab fikih.",
+        statusLabel: "Beda Pendapat Mazhab (Konteks Terpotong)",
+        sanadBadge: "Hadis Sahih • Perbandingan 4 Mazhab",
+        dalilSourceLabel: "HR. Bukhari No. 1 & Muslim No. 1907",
+        arabicText: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+        translationText: "“Sesungguhnya setiap amalan tergantung pada niatnya, dan setiap orang akan mendapatkan sesuai apa yang ia niatkan.” (HR. Bukhari No. 1 & Muslim No. 1907)",
+        step1_analysis: "Judul dan potongan klip memakai kalimat vonis mutlak ('salat batal') yang langsung memicu kepanikan serta perdebatan di kolom komentar.",
+        step1_bias: "Penonton terdorong langsung percaya karena gaya penyampaian yang tegas, tanpa menyadari kalimat sebelumnya telah dipotong.",
+        step2_analysis: "Klip disebarkan oleh akun potongan pendek (clipper) yang tidak menautkan kanal kajian resmi sang penceramah.",
+        step2_bias: "Waspada Authority Bias: atribut keagamaan tidak menggantikan keharusan mengecek penjelasan utuh sebuah bab fikih.",
+        step3_context: "Dalam rekaman kajian lengkapnya, penceramah sedang menguraikan perbandingan mazhab. Mayoritas ulama (Hanafiyah, Malikiyah, Hanabilah) memandang niat cukup di dalam hati. Dalam mazhab Syafi'i, melafalkan niat (ushalli) hukumnya sunnah untuk membantu kekhusyukan, bukan syarat sah yang membatalkan salat bila ditinggalkan.",
+        step3_searchQuery: "kajian utuh perbedaan mazhab melafalkan niat salat",
+        step4_dalil: "HR. Bukhari No. 1 & Muslim No. 1907 (Muttafaqun 'Alaih / Sahih): 'Sesungguhnya setiap amalan tergantung pada niatnya.' Ulama empat mazhab sepakat tempat niat adalah di dalam hati.",
+        step4_scholarly: "Perbedaan pendapat dalam pelafalan niat merupakan khilafiyah mu'tabarah yang tidak boleh dijadikan alasan saling menyalahkan atau membatalkan ibadah sesama Muslim.",
+        waSummary: "Assalamu'alaikum warahmatullahi wabarakatuh. Izin meluruskan konteks video TikTok tentang niat salat yang beredar:\n\nDalam kajian lengkapnya, pembahasan tersebut menjelaskan perbandingan mazhab. Ulama sepakat tempat niat adalah di dalam hati (HR. Bukhari & Muslim). Melafalkan niat sebelum takbir dihukumi sunnah dalam mazhab Syafi'i untuk membantu kekhusyukan, dan salat tetap sah apabila tidak dilafalkan.\n\nSemoga informasi utuh ini menenangkan kita dalam beribadah. (Sumber: TabayyunHub)"
+      },
+      {
+        id: 2,
+        category: "Potongan Konteks",
+        platform: "Instagram Reels • Klip 40 Detik",
+        sampleUrl: "https://www.instagram.com/reel/C9xK2Lp81mQ-hadis-keutamaan-sedekah-subuh-dan-balasan-700-kali/",
+        title: "“Keutamaan sedekah subuh didoakan malaikat dan balasan berlipat ganda”",
+        summary: "Membahas keutamaan sedekah pagi hari, namun sering dipotong dari penjelasan syarat keikhlasan dan prioritas nafkah wajib keluarga.",
+        statusLabel: "Selaras Rujukan • Perlu Konteks Utuh",
+        sanadBadge: "Ayat Al-Qur'an & Hadis Sahih (Bukhari/Muslim)",
+        dalilSourceLabel: "QS. Al-Baqarah [2]: 261 & HR. Bukhari No. 1442",
+        arabicText: "مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ إِلَّا مَلَكَانِ يَنْزِلَانِ فَيَقُولُ أَحَدُهُمَا: اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا",
+        translationText: "“Tidak ada satu subuh pun yang dialami hamba-hamba Allah melainkan turun kepada mereka dua malaikat. Salah satunya berdoa: 'Ya Allah, berilah ganti bagi orang yang berinfak...'” (HR. Bukhari No. 1442 & Muslim No. 1010)",
+        step1_analysis: "Sebagian pembuat konten menambahkan klaim angka atau janji kekayaan instan di luar redaksi hadis untuk menarik perhatian penonton.",
+        step1_bias: "Social proof berupa ribuan komentar testimoni sering menggeser niat ikhlas menjadi sekadar perhitungan transaksional.",
+        step2_analysis: "Pastikan penyampai mengutip redaksi hadis sesuai riwayat Bukhari-Muslim tanpa menambah-nambahi janji yang tidak bersumber dari syariat.",
+        step2_bias: "Kajian yang baik selalu menempatkan fadilah amal bersama syarat adab dan keikhlasan.",
+        step3_context: "Dalil tentang doa malaikat di waktu pagi bagi orang yang berinfak memang sahih. Namun dalam kajian utuh, ulama mengingatkan bahwa sedekah sunnah tidak boleh menelantarkan nafkah wajib keluarga atau menunda pembayaran utang jatuh tempo.",
+        step3_searchQuery: "kajian lengkap hadis sedekah subuh bukhari muslim dan adab infak",
+        step4_dalil: "HR. Bukhari No. 1442 & HR. Muslim No. 1010 (Sahih) tentang doa dua malaikat di pagi hari bagi orang yang berinfak, serta QS. Al-Baqarah [2]: 261–262 tentang pelipatgandaan pahala infak yang ikhlas tanpa menyebut-nyebut pemberian.",
+        step4_scholarly: "Imam An-Nawawi dalam Syarh Shahih Muslim menjelaskan bahwa keutamaan infak pagi berlaku untuk segala bentuk kebaikan dan nafkah yang diniatkan karena Allah SWT.",
+        waSummary: "Assalamu'alaikum warahmatullahi wabarakatuh. Berbagi catatan rujukan terkait video Reels tentang keutamaan sedekah subuh:\n\nHadis tentang dua malaikat yang mendoakan orang berinfak di waktu pagi adalah riwayat sahih (HR. Bukhari No. 1442 & Muslim No. 1010). Dalam kajian utuhnya, ulama mengingatkan agar sedekah tetap dilandasi keikhlasan (QS. Al-Baqarah: 261–262) dan tidak mengabaikan kewajiban nafkah keluarga.\n\nSemoga amal kita diterima Allah SWT. (Sumber: TabayyunHub)"
+      },
+      {
+        id: 3,
+        category: "Potongan Konteks",
+        platform: "YouTube Shorts • Klip 30 Detik",
+        sampleUrl: "https://youtube.com/shorts/8kLmN2pQ9xR?feature=share&topic=hukum-paylater-dan-transaksi-digital-dalam-islam",
+        title: "“Hukum transaksi digital dan fitur keuangan modern yang dipotong sebelum syaratnya”",
+        summary: "Kesimpulan hukum disampaikan sepotong tanpa menyertakan rincian akad, pengecualian, serta pembahasan fikih muamalah kontemporer.",
+        statusLabel: "Perlu Konteks Utuh",
+        sanadBadge: "Dalil Al-Qur'an & Kaidah Fikih Muamalah",
+        dalilSourceLabel: "QS. Al-Baqarah [2]: 275",
+        arabicText: "وَأَحَلَّ اللّٰهُ الْبَيْعَ وَحَرَّمَ الرِّبٰوا",
+        translationText: "“Padahal Allah telah menghalalkan jual beli dan mengharamkan riba.” (QS. Al-Baqarah [2]: 275)",
+        step1_analysis: "Judul diberi label huruf kapital 'HUKUM TERBARU! SEMUA OTOMATIS HARAM!' untuk memancing klik cepat dan perdebatan panas.",
+        step1_bias: "Efek potong cepat membuat audiens kehilangan penjelasan tentang syarat akad yang sebenarnya membedakan transaksi halal dan terlarang.",
+        step2_analysis: "Periksa apakah penceramah memiliki kepakaran di bidang fikih muamalah atau merujuk pada fatwa Dewan Syariah Nasional.",
+        step2_bias: "Dalam fikih muamalah, perubahan kecil pada struktur akad dapat mengubah kesimpulan hukum secara signifikan.",
+        step3_context: "Pada video kajian utuhnya, penceramah merinci perbedaan antara layanan pinjaman berbunga/denda keterlambatan ribawi dengan akad jual-beli bertempo yang jelas biayanya di awal. Pemotongan video menghilangkan bagian rincian tersebut.",
+        step3_searchQuery: "kajian lengkap fikih muamalah transaksi digital dan akad syariah",
+        step4_dalil: "QS. Al-Baqarah [2]: 275 ('Allah telah menghalalkan jual beli dan mengharamkan riba'), HR. Muslim No. 1598 (larangan transaksi ribawi), serta Kaidah Fikih: hukum asal muamalah adalah mubah sampai ada dalil yang melarangnya.",
+        step4_scholarly: "Untuk hukum transaksi keuangan digital, rujuk fatwa resmi Dewan Syariah Nasional (DSN-MUI) atau kajian muamalah yang membahas struktur akad secara rinci.",
+        waSummary: "Assalamu'alaikum warahmatullahi wabarakatuh. Izin melengkapi konteks potongan video YouTube Shorts mengenai hukum transaksi digital:\n\nDalam pembahasan lengkapnya, hukum transaksi sangat bergantung pada rincian akad (ada tidaknya unsur bunga/riba atau ketidakjelasan). Karena itu, kita perlu menyimak penjelasan syarat-syaratnya secara utuh dan merujuk fatwa syariah yang kredibel sebelum menyimpulkan.\n\nSemoga bermanfaat. (Sumber: TabayyunHub)"
+      },
+      {
+        id: 4,
+        category: "Sanad Lemah / Palsu",
+        platform: "Instagram Reels & WhatsApp • Klip 45 Detik",
+        sampleUrl: "https://www.instagram.com/reel/C8pQ9Lm11xZ-hadis-ancaman-siksa-kubur-wajib-sebarkan/",
+        title: "“Hadis ancaman siksa kubur spesifik disertai perintah wajib menyebarkan pesan”",
+        summary: "Menggunakan backsound sedih dan mengatasnamakan sabda Rasulullah SAW tanpa menyebutkan perawi maupun kitab hadis yang sahih.",
+        statusLabel: "Perlu Hati-hati / Cek Sanad",
+        sanadBadge: "Perlu Verifikasi Sanad (Indikasi Maudhu'/Dhaif)",
+        dalilSourceLabel: "HR. Muslim No. 5 (Prinsip Verifikasi Hadis)",
+        arabicText: "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+        translationText: "“Cukuplah seseorang dikatakan berdusta apabila ia menceritakan (menyampaikan) setiap apa yang ia dengar.” (HR. Muslim No. 5)",
+        step1_analysis: "Menggunakan musik latar emosional dan ancaman rasa takut agar penerima pesan merasa bersalah jika tidak segera menekan tombol bagikan.",
+        step1_bias: "Social proof berupa ribuan komentar 'Aamiin' membuat pesan berantai tampak seolah-olah riwayat yang sudah terverifikasi.",
+        step2_analysis: "Konten tidak mencantumkan nama ulama hadis ataupun sumber kitab rujukan yang dapat ditelusuri sanadnya.",
+        step2_bias: "Menisbatkan perkataan yang tidak jelas asal-usulnya kepada Nabi SAW merupakan pelanggaran berat dalam etika periwayatan.",
+        step3_context: "Peringatan tentang kehidupan akhirat memang bagian dari akidah Islam, namun rincian azab yang disertai ancaman 'jika tidak disebarkan akan dilaknat' tidak bersumber dari Al-Qur'an maupun hadis sahih.",
+        step3_searchQuery: "cara memeriksa kesahihan hadis dan larangan hadis palsu",
+        step4_dalil: "HR. Muslim No. 5 (Sahih): 'Cukuplah seseorang dikatakan berdusta apabila ia menyampaikan setiap apa yang ia dengar.' Hadis dengan redaksi ancaman wajib menyebarkan pesan viral tidak ditemukan sanadnya dalam kitab hadis mu'tabar.",
+        step4_scholarly: "Pastikan setiap kutipan yang diawali 'Rasulullah bersabda...' memiliki keterangan perawi (seperti Bukhari, Muslim, Abu Dawud, Tirmidzi) sebelum dibagikan.",
+        waSummary: "Assalamu'alaikum warahmatullahi wabarakatuh. Sekadar pengingat tabayyun terkait video Reels/WhatsApp kutipan hadis siksa kubur yang beredar:\n\nSebelum meneruskan narasi yang mengatasnamakan sabda Rasulullah SAW, mari kita pastikan terlebih dahulu kejelasan perawi dan sumber kitabnya agar tidak ikut menyebarkan riwayat yang belum teruji kesahihannya (HR. Muslim No. 5).\n\nMari saling menjaga ketelitian dalam berbagi nasihat agama. (Sumber: TabayyunHub)"
+      }
+    ];
+
+    // 2. GLOBAL STATE
+    let currentWaText = curatedCases[0].waSummary;
+    let activeArchiveCat = "Semua";
+    let archiveSearchTerm = "";
+    let pauseTimerInterval = null;
+
+    // 3. URL PLATFORM DETECTOR & SLUG EXTRACTOR
+    function parseVideoUrlMetadata(rawUrl) {
+      const trimmed = (rawUrl || "").trim();
+      if (!trimmed) {
+        return {
+          platform: "Tautan Umum",
+          badgeColor: "bg-sand-100 text-stone-600",
+          extractedKeywords: ""
+        };
+      }
+
+      let platform = "Tautan Media Sosial / Web";
+      let badgeColor = "bg-sage-100 text-sage-900";
+      let extractedKeywords = "";
+
+      try {
+        const parsed = new URL(trimmed.startsWith("http") ? trimmed : `https://${trimmed}`);
+        const host = parsed.hostname.toLowerCase();
+
+        if (host.includes("tiktok.com")) {
+          platform = "TikTok";
+          badgeColor = "bg-stone-900 text-white";
+        } else if (host.includes("youtube.com") || host.includes("youtu.be")) {
+          platform = parsed.pathname.includes("/shorts/") ? "YouTube Shorts" : "YouTube";
+          badgeColor = "bg-rose-100 text-rose-800";
+        } else if (host.includes("instagram.com")) {
+          platform = parsed.pathname.includes("/reel") ? "Instagram Reels" : "Instagram";
+          badgeColor = "bg-amberwarm-100 text-amberwarm-700";
+        } else if (host.includes("facebook.com") || host.includes("fb.watch")) {
+          platform = "Facebook Video / Reels";
+          badgeColor = "bg-blue-100 text-blue-800";
+        } else if (host.includes("twitter.com") || host.includes("x.com")) {
+          platform = "X (Twitter)";
+          badgeColor = "bg-stone-800 text-white";
+        } else if (host.includes("whatsapp.com") || host.includes("wa.me")) {
+          platform = "Tautan WhatsApp";
+          badgeColor = "bg-emerald-100 text-emerald-800";
+        }
+
+        const rawSegments = `${decodeURIComponent(parsed.pathname)} ${decodeURIComponent(parsed.search)}`
+          .replace(/\/(video|reel|reels|shorts|watch|share|feature|utm_[a-z]+)\b/gi, " ")
+          .replace(/[^a-zA-Z\u00C0-\u024F\s-]/g, " ")
+          .replace(/[-_]+/g, " ")
+          .split(/\s+/)
+          .filter(w => w.length > 2 && !["www", "com", "https", "http", "php", "html", "status"].includes(w.toLowerCase()));
+
+        if (rawSegments.length > 0) {
+          extractedKeywords = rawSegments.slice(0, 12).join(" ");
+        }
+      } catch (e) {
+        // Ignore invalid partial URL
+      }
+
+      return { platform, badgeColor, extractedKeywords };
+    }
+
+    function updateUrlDetectionUI() {
+      const urlInput = document.getElementById("video-url-input");
+      const clearBtn = document.getElementById("clear-url-btn");
+      const pill = document.getElementById("detected-platform-pill");
+      const pillText = document.getElementById("detected-platform-text");
+      const slugPreview = document.getElementById("url-slug-preview");
+      const slugText = document.getElementById("url-slug-text");
+
+      const val = urlInput.value.trim();
+      if (!val) {
+        clearBtn.classList.add("hidden");
+        pill.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sand-100 text-stone-600 text-xs font-bold transition-all";
+        pillText.textContent = "Mendukung TikTok, YouTube, Instagram, Facebook, X, WhatsApp & Web";
+        slugPreview.classList.add("hidden");
+        return;
+      }
+
+      clearBtn.classList.remove("hidden");
+      const meta = parseVideoUrlMetadata(val);
+      pill.className = `inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold transition-all ${meta.badgeColor}`;
+      pillText.textContent = `Platform Terdeteksi: ${meta.platform}`;
+
+      if (meta.extractedKeywords) {
+        slugPreview.classList.remove("hidden");
+        slugText.textContent = `Kata kunci terbaca dari tautan: "${meta.extractedKeywords}"`;
+      } else {
+        slugPreview.classList.add("hidden");
+      }
+    }
+
+    // 4. UI UTILITIES (TABS, TOAST, CLIPBOARD, PAUSE MODAL)
+    function switchStepTab(stepNum) {
+      const tabs = document.querySelectorAll(".step-tab");
+      const panels = document.querySelectorAll(".step-panel");
+
+      tabs.forEach(tab => {
+        const currentStep = parseInt(tab.getAttribute("data-step-tab"), 10);
+        const labelEl = tab.querySelector("span");
+        const titleEl = tab.querySelector("p");
+
+        if (currentStep === stepNum) {
+          tab.className = "step-tab active text-left p-3.5 rounded-2xl border-2 border-sage-700 bg-sage-50/90 transition-all";
+          if (labelEl) labelEl.className = "text-[11px] font-extrabold uppercase tracking-wider text-sage-700";
+          if (titleEl) titleEl.className = "font-bold text-xs sm:text-sm text-sage-900 line-clamp-1";
+        } else {
+          tab.className = "step-tab text-left p-3.5 rounded-2xl border border-sand-200 bg-white hover:border-sage-600 transition-all";
+          if (labelEl) labelEl.className = "text-[11px] font-extrabold uppercase tracking-wider text-stone-400";
+          if (titleEl) titleEl.className = "font-bold text-xs sm:text-sm text-stone-700 line-clamp-1";
+        }
+      });
+
+      panels.forEach(panel => {
+        if (panel.id === `step-panel-${stepNum}`) {
+          panel.classList.remove("hidden");
+        } else {
+          panel.classList.add("hidden");
+        }
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      const toastMsg = document.getElementById("toast-message");
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = message;
+      toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-2");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(window.__toastTimeout);
+      window.__toastTimeout = setTimeout(() => {
+        toast.classList.remove("opacity-100", "translate-y-0");
+        toast.classList.add("opacity-0", "pointer-events-none", "translate-y-2");
+      }, 3200);
+    }
+
+    function copySafely(text, successMsg) {
+      if (!text) return;
+      const helper = document.createElement("textarea");
+      helper.value = text;
+      helper.style.position = "fixed";
+      helper.style.opacity = "0";
+      document.body.appendChild(helper);
+      helper.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (e) {
+        showToast("Gagal menyalin teks secara otomatis.");
+      }
+      document.body.removeChild(helper);
+    }
+
+    function openPauseModal() {
+      const modal = document.getElementById("pause-modal");
+      const numEl = document.getElementById("pause-countdown-number");
+      if (!modal || !numEl) return;
+
+      let count = 5;
+      numEl.textContent = String(count);
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      clearInterval(pauseTimerInterval);
+      pauseTimerInterval = setInterval(() => {
+        count -= 1;
+        if (count > 0) {
+          numEl.textContent = String(count);
+        } else {
+          numEl.textContent = "✓";
+          clearInterval(pauseTimerInterval);
+        }
+      }, 1000);
+    }
+
+    function closePauseModal() {
+      const modal = document.getElementById("pause-modal");
+      clearInterval(pauseTimerInterval);
+      if (modal) {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+    }
+
+    // 5. POPULATE 4-STEP WORKSPACE
+    function renderAnalysisToWorkspace(data, metaInfo = "") {
+      document.getElementById("result-status-badge").textContent = data.statusLabel || "Perlu Konteks Utuh";
+      document.getElementById("result-source-meta").textContent = metaInfo || "Hasil Bedah Link Video • 4 Langkah Digital Tabayyun";
+      document.getElementById("result-headline").textContent = data.headline || "Hasil Verifikasi Pembahasan & Dalil Video";
+
+      // Step 1
+      document.getElementById("step1-analysis").textContent = data.step1_analysis;
+      document.getElementById("step1-bias").textContent = data.step1_bias;
+
+      // Step 2
+      document.getElementById("step2-analysis").textContent = data.step2_analysis;
+      document.getElementById("step2-bias").textContent = data.step2_bias;
+
+      // Step 3
+      document.getElementById("step3-context").textContent = data.step3_context;
+      const searchQueryText = data.step3_searchQuery || "kajian lengkap islam sesuai sunnah dan mazhab";
+      document.getElementById("step3-search-query").textContent = `"${searchQueryText}"`;
+      document.getElementById("step3-youtube-link").href = `https://www.youtube.com/results?search_query=${encodeURIComponent(searchQueryText)}`;
+
+      // Step 4 (Arabic + Translation + Sanad + Scholarly)
+      const arabicBox = document.getElementById("step4-arabic-box");
+      const arabicTextEl = document.getElementById("step4-arabic-text");
+      const translationEl = document.getElementById("step4-translation-text");
+      const sourceLabelEl = document.getElementById("step4-dalil-source-label");
+
+      sourceLabelEl.textContent = data.dalilSourceLabel || data.sanadBadge || "Ayat Al-Qur'an & Kitab Hadis";
+
+      const hasArabic = Boolean(data.arabicText && data.arabicText.trim());
+      const hasTranslation = Boolean(data.translationText && data.translationText.trim());
+
+      if (hasArabic || hasTranslation) {
+        arabicBox.classList.remove("hidden");
+        if (hasArabic) {
+          arabicTextEl.classList.remove("hidden");
+          arabicTextEl.textContent = data.arabicText;
+        } else {
+          arabicTextEl.classList.add("hidden");
+        }
+        if (hasTranslation) {
+          translationEl.classList.remove("hidden");
+          translationEl.textContent = data.translationText;
+        } else {
+          translationEl.classList.add("hidden");
+        }
+      } else {
+        arabicBox.classList.add("hidden");
+      }
+
+      document.getElementById("step4-sanad-badge").textContent = data.sanadBadge || "Verifikasi Ayat & Sanad Hadis";
+      document.getElementById("step4-dalil").textContent = data.step4_dalil;
+      document.getElementById("step4-scholarly").textContent = data.step4_scholarly;
+      currentWaText = data.waSummary;
+
+      switchStepTab(1);
+    }
+
+    // 6. GEMINI API WITH EXPONENTIAL BACKOFF + UNIVERSAL ISLAMIC TOPIC FALLBACK
+    async function fetchGeminiWithBackoff(url, options, maxRetries = 3) {
+      let delay = 1000;
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const res = await fetch(url, options);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return await res.json();
+        } catch (err) {
+          if (attempt === maxRetries) throw err;
+          await new Promise(r => setTimeout(r, delay));
+          delay *= 2;
+        }
+      }
+    }
+
+    function buildLocalSmartFallback(videoUrl, extraNotes, urlMeta) {
+      const combined = `${videoUrl} ${urlMeta.extractedKeywords} ${extraNotes}`.toLowerCase();
+
+      if (combined.includes("niat") && combined.includes("salat")) {
+        return {
+          ...curatedCases[0],
+          headline: extraNotes || "Pembahasan video terkait hukum melafalkan niat salat sebelum takbir (perbandingan mazhab)."
+        };
+      }
+      if (combined.includes("sedekah") || combined.includes("zakat") || combined.includes("infak")) {
+        return {
+          ...curatedCases[1],
+          headline: extraNotes || `Pembahasan video dari ${urlMeta.platform} mengenai keutamaan sedekah/infak serta dalil Al-Qur'an dan hadisnya.`
+        };
+      }
+      if (combined.includes("riba") || combined.includes("paylater") || combined.includes("transaksi") || combined.includes("jual beli")) {
+        return {
+          ...curatedCases[2],
+          headline: extraNotes || `Pembahasan video dari ${urlMeta.platform} mengenai fikih muamalah dan hukum transaksi digital.`
+        };
+      }
+      if (combined.includes("siksa kubur") || combined.includes("dilaknat") || combined.includes("sebarkan")) {
+        return {
+          ...curatedCases[3],
+          headline: extraNotes || `Pembahasan video dari ${urlMeta.platform} terkait kutipan hadis ancaman yang belum terverifikasi sanadnya.`
+        };
+      }
+
+      if (combined.includes("salat") || combined.includes("sholat") || combined.includes("wudhu") || combined.includes("qunut") || combined.includes("sujud") || combined.includes("azan")) {
+        return {
+          headline: extraNotes || `Pembahasan video dari ${urlMeta.platform} mengenai tata cara atau hukum ibadah salat/bersuci (${urlMeta.extractedKeywords || "fikih ibadah"}).`,
+          statusLabel: "Perlu Konteks Utuh & Cek Mazhab",
+          sanadBadge: "Fikih Ibadah & Dalil Sunnah",
+          dalilSourceLabel: "HR. Bukhari No. 757 & Muslim No. 397",
+          arabicText: "صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي",
+          translationText: "“Salatlah kalian sebagaimana kalian melihat aku salat.” (HR. Bukhari No. 757)",
+          step1_analysis: "Klip pendek tentang tata cara ibadah sering menggunakan judul 'Salat Salah Seumur Hidup!' yang memicu rasa cemas berlebihan bagi penonton awam.",
+          step1_bias: "Potongan kalimat singkat tanpa penjelasan rukun, wajib, dan sunnah mudah memicu perdebatan antar-pengikut mazhab.",
+          step2_analysis: "Cek apakah penyampai menjelaskan perbedaan pendapat ulama secara berimbang atau hanya memaparkan satu pendapat seolah-olah satu-satunya yang benar.",
+          step2_bias: "Waspada Authority Bias: ketegasan intonasi tidak menggantikan rujukan kitab fikih maupun hadis sahih.",
+          step3_context: "Banyak rincian gerakan dan bacaan salat memiliki variasi riwayat yang sahih atau perbedaan ijtihad antar-mazhab fikih. Menonton kajian utuh membantu membedakan mana rukun/syarat yang membatalkan dan mana variasi sunnah.",
+          step3_searchQuery: `kajian lengkap fikih salat dalil hadis dan perbedaan mazhab ${extraNotes || urlMeta.extractedKeywords || ""}`.trim(),
+          step4_dalil: "HR. Bukhari No. 757 ('Salatlah kalian sebagaimana kalian melihat aku salat') serta hadis-hadis sifat salat Nabi SAW dan rukun salat. Periksa derajat hadis dan konteks riwayat sebelum menyimpulkan keabsahan ibadah orang lain.",
+          step4_scholarly: "Para ulama mazhab (Hanafi, Maliki, Syafi'i, Hanbali) memiliki penjelasan rinci atas hadis-hadis ibadah. Selama masih dalam koridor dalil yang muktabar, hindari menyalahkan ibadah sesama Muslim.",
+          waSummary: `Assalamu'alaikum warahmatullahi wabarakatuh. Izin melengkapi konteks video ${urlMeta.platform} terkait pembahasan salat/ibadah:\n\nDalam fikih ibadah, ada ketentuan rukun/syarat yang disepakati dan ada pula variasi teknis yang dibahas ulama lintas mazhab (berdasarkan HR. Bukhari: 'Salatlah sebagaimana kalian melihat aku salat'). Simak penjelasan utuhnya agar tidak menimbulkan kekeliruan atau saling menyalahkan.\n\nSemoga ibadah kita semakin khusyuk. (Sumber: TabayyunHub)`
+        };
+      }
+
+      if (combined.includes("lisan") || combined.includes("ghibah") || combined.includes("marah") || combined.includes("akhlak") || combined.includes("adab") || combined.includes("sabar")) {
+        return {
+          headline: extraNotes || `Pembahasan video dari ${urlMeta.platform} mengenai akhlak, adab, dan penjagaan diri (${urlMeta.extractedKeywords || "akhlak & tazkiyah"}).`,
+          statusLabel: "Perlu Konteks Utuh & Cek Dalil",
+          sanadBadge: "Ayat Al-Qur'an, Hadis & Adab Islam",
+          dalilSourceLabel: "QS. Al-Hujurat [49]: 12 & HR. Bukhari/Muslim",
+          arabicText: "وَلَا يَغْتَبْ بَّعْضُكُمْ بَعْضًاۗ اَيُحِبُّ اَحَدُكُمْ اَنْ يَّأْكُلَ لَحْمَ اَخِيْهِ مَيْتًا فَكَرِهْتُمُوْهُ",
+          translationText: "“Dan janganlah sebagian kamu menggunjing sebagian yang lain. Sukakah salah seorang di antara kamu memakan daging saudaranya yang sudah mati? Maka tentulah kamu merasa jijik kepadanya.” (QS. Al-Hujurat [49]: 12)",
+          step1_analysis: "Konten nasihat akhlak sering dipadukan dengan kutipan emosional atau sindiran tajam yang ironisnya justru memancing komentar saling menyindir.",
+          step1_bias: "Confirmation bias membuat penonton merasa nasihat tersebut pas untuk orang lain, padahal inti tabayyun dan adab adalah introspeksi diri.",
+          step2_analysis: "Perhatikan apakah isi video benar-benar merujuk pada Al-Qur'an, hadis, dan nasihat ulama, atau sekadar opini populer yang dibungkus istilah agama.",
+          step2_bias: "Waspada Authority Bias: tampilan meyakinkan perlu tetap dicek kesesuaiannya dengan tuntunan syariat.",
+          step3_context: "Pembahasan adab dan akhlak dalam Islam selalu menekankan keseimbangan antara ketegasan prinsip, keadilan dalam menilai, dan kelembutan dalam berdakwah serta berinteraksi.",
+          step3_searchQuery: `kajian lengkap adab akhlak islam dalil al quran dan hadis ${extraNotes || urlMeta.extractedKeywords || ""}`.trim(),
+          step4_dalil: "QS. Al-Hujurat [49]: 11–12 (larangan saling merendahkan, berburuk sangka, dan ghibah), QS. Al-Isra' [17]: 36, serta HR. Muslim No. 5 tentang kehati-hatian menyampaikan perkataan.",
+          step4_scholarly: "Ulama akhlak seperti Imam Al-Ghazali dan Imam An-Nawawi menekankan bahwa kebenaran nasihat harus berjalan seiring dengan adab dan keakuratan dalil.",
+          waSummary: `Assalamu'alaikum warahmatullahi wabarakatuh. Sedikit catatan tabayyun terkait video ${urlMeta.platform} bertema adab/akhlak:\n\nNasihat tentang menjaga lisan, menjauhi buruk sangka, dan bersikap santun sejalan dengan QS. Al-Hujurat: 12. Mari kita terapkan dengan penuh hikmah dan memastikan rujukan dalilnya tepat.\n\nSemoga Allah membimbing kita pada akhlak yang mulia. (Sumber: TabayyunHub)`
+        };
+      }
+
+      const topicSummary = extraNotes
+        ? `Video dari ${urlMeta.platform} membahas topik keislaman: "${extraNotes}"`
+        : urlMeta.extractedKeywords
+          ? `Video dari ${urlMeta.platform} dengan indikasi topik keislaman dari tautan: "${urlMeta.extractedKeywords}"`
+          : `Tautan video keislaman dari ${urlMeta.platform} (${videoUrl})`;
+
+      const searchHint = extraNotes || urlMeta.extractedKeywords || "kajian lengkap dalil hadis agama islam";
+
+      return {
+        headline: topicSummary,
+        statusLabel: "Perlu Konteks Utuh & Cek Dalil/Sanad",
+        sanadBadge: "Verifikasi Ayat Al-Qur'an & Sanad Hadis",
+        dalilSourceLabel: "QS. Al-Hujurat [49]: 6 & QS. Al-Isra' [17]: 36",
+        arabicText: "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ جَآءَكُمْ فَاسِقٌۢ بِنَبَاٍ فَتَبَيَّنُوْٓا اَنْ تُصِيْبُوْا قَوْمًاۢ بِجَهَالَةٍ",
+        translationText: "“Wahai orang-orang yang beriman! Jika seseorang yang fasik datang kepadamu membawa suatu berita, maka telitilah kebenarannya, agar kamu tidak mencelakakan suatu kaum karena kecerobohan...” (QS. Al-Hujurat [49]: 6)",
+        step1_analysis: `Tautan dari ${urlMeta.platform} berformat konten singkat/viral yang sering menonjolkan potongan dramatis. Tahan reaksi emosional dan hindari langsung membagikan tautan sebelum memeriksa kelengkapan pembahasannya.`,
+        step1_bias: "Algoritma media sosial memprioritaskan video dengan tingkat interaksi tinggi (views, likes, komentar), bukan berdasarkan validitas ayat, hadis, atau pendapat ulama.",
+        step2_analysis: `Periksa profil pengunggah tautan ${urlMeta.platform} tersebut—pastikan apakah diunggah oleh kanal resmi penceramah/lembaga kredibel atau akun pemotong klip (reposter) yang mencopot konteks.`,
+        step2_bias: "Waspada Authority Bias: gaya penyampaian meyakinkan atau penampilan agamis tetap harus diimbangi dengan pengecekan rujukan kitab, ayat Al-Qur'an, dan sanad hadis.",
+        step3_context: extraNotes
+          ? `Terkait pembahasan "${extraNotes}", video berdurasi singkat umumnya memotong bagian pendahuluan, syarat berlakunya hukum, dalil pembanding, dan pengecualian kasus. Telusuri video kajian lengkapnya agar tidak terjebak kesimpulan sepihak.`
+          : "Karena tautan video pendek sering tidak menampilkan judul lengkap (atau bersifat privat), pastikan kamu menonton versi rekaman penuhnya atau menuliskan judul/kutipan isi ceramahnya di kolom catatan tambahan agar dalil & hadis spesifiknya dapat diurai lebih tajam.",
+        step3_searchQuery: `kajian lengkap dalil hadis ${searchHint.slice(0, 55)}`,
+        step4_dalil: "Setiap materi keislaman wajib diuji pada dalil Al-Qur'an (ayat, surat, dan tafsirnya) serta hadis (matan, perawi, dan derajat sanadnya: Sahih, Hasan, Dhaif, atau Maudhu'). Landasi sikap kritis dengan QS. Al-Hujurat [49]: 6, QS. Al-Isra' [17]: 36, dan HR. Muslim No. 5.",
+        step4_scholarly: "Cocokkan kutipan ayat maupun hadis dengan kitab rujukan muktabar (seperti Kutubus Sittah, kitab tafsir, dan kitab fikih) atau penjelasan ulama/lembaga keagamaan resmi sebelum menjadikannya pedoman.",
+        waSummary: `Assalamu'alaikum warahmatullahi wabarakatuh. Izin berbagi catatan tabayyun terkait tautan video ${urlMeta.platform} yang beredar:\n\n${topicSummary}\n\nSebelum menyimpulkan hukumnya atau meneruskannya, mari kita pastikan terlebih dahulu video kajian lengkapnya serta kejelasan ayat Al-Qur'an, sanad hadis, dan rujukan ulamanya agar tidak terjadi salah paham (QS. Al-Hujurat: 6).\n\nSemoga bermanfaat. (Sumber: TabayyunHub)`
+      };
+    }
+
+    async function runTabayyunUrlAnalyzer(videoUrl, extraNotes, urlMeta) {
+      const apiKey = "";
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const systemPrompt = `Kamu adalah ensiklopedia & asisten literasi keagamaan digital pada portal TabayyunHub (berbasis penelitian Bunga Reswara Ovilza, Departemen Teknik Komputer, Universitas Andalas, 2026).
+Cakupan materimu BEBAS dan MENYELURUH untuk seluruh tema keislaman (akidah, fikih ibadah, muamalah/keuangan, munakahat/keluarga, akhlak/adab, tafsir, hadis, sirah, hingga keutamaan amal)—tidak terbatas pada contoh tertentu.
+
+Pengguna memberikan TAUTAN (URL) video dari media sosial (TikTok, YouTube/Shorts, Instagram Reels, Facebook, X, WhatsApp, dll.) beserta catatan/kutipan opsional tentang isi video.
+Tugasmu:
+1. Identifikasi apa yang dibahas di dalam video tersebut secara jelas dan objektif.
+2. Sajikan pembahasan lengkap keislaman beserta DALIL AL-QUR'AN dan HADIS (lengkap dengan teks Arab asli berharakat, terjemahan bahasa Indonesia, nama surat/ayat atau kitab & nomor/perawi hadis, serta status/derajat sanadnya: Sahih, Hasan, Dhaif, Maudhu', atau perlu verifikasi lanjutan) serta rujukan kitab/ulama/mazhab.
+3. Susun analisis ke dalam 4 Langkah Digital Tabayyun Workflow dengan bahasa yang santun, jernih, akademis namun mudah dipahami publik, dan tidak menghakimi penceramah secara personal:
+   - Langkah 1: Jeda & kendalikan emosi saat melihat judul clickbait.
+   - Langkah 2: Cek identitas & kompetensi keilmuan penceramah.
+   - Langkah 3: Cari video kajian lengkap agar konteks tidak terpotong.
+   - Langkah 4: Verifikasi ayat Al-Qur'an, hadis & status sanadnya, serta rujukan ulama/mazhab tepercaya.`;
+
+      const userPrompt = `Platform Terdeteksi: ${urlMeta.platform}\nTautan Video: ${videoUrl}\nKata Kunci dari URL: ${urlMeta.extractedKeywords || "Tidak ada slug teks pada URL"}\nTambahan Judul/Kutipan Isi Video dari Pengguna: ${extraNotes || "Tidak diisi"}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userPrompt }] }],
+        tools: [{ google_search: {} }],
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema: {
+            type: "OBJECT",
+            properties: {
+              headline: { type: "STRING", description: "Ringkasan jelas dan lengkap mengenai topik/materi keislaman yang dibahas di dalam video tersebut" },
+              statusLabel: { type: "STRING", description: "Pilih salah satu: 'Perlu Konteks Utuh', 'Beda Pendapat Mazhab', 'Perlu Hati-hati / Cek Sanad', atau 'Selaras Rujukan'" },
+              sanadBadge: { type: "STRING", description: "Label ringkas status dalil/hadis & sanadnya" },
+              dalilSourceLabel: { type: "STRING", description: "Sumber ayat atau hadis utama, misal: 'QS. Al-Baqarah [2]: 275 & HR. Muslim No. ...'" },
+              arabicText: { type: "STRING", description: "Teks Arab ayat Al-Qur'an atau hadis utama yang relevan dengan pembahasan video" },
+              translationText: { type: "STRING", description: "Terjemahan bahasa Indonesia dari teks Arab ayat atau hadis tersebut beserta sumbernya" },
+              step1_analysis: { type: "STRING", description: "Langkah 1: Analisis framing clickbait, judul sensasional, dan pemicu emosi pada video" },
+              step1_bias: { type: "STRING", description: "Langkah 1: Penjelasan jebakan social proof (likes/views) atau confirmation bias" },
+              step2_analysis: { type: "STRING", description: "Langkah 2: Evaluasi sumber akun/penceramah dan pentingnya kompetensi/sanad keilmuan" },
+              step2_bias: { type: "STRING", description: "Langkah 2: Peringatan singkat agar tidak terjebak authority bias" },
+              step3_context: { type: "STRING", description: "Langkah 3: Pembahasan & rekonstruksi konteks utuh materi keislaman tersebut yang sering terpotong pada klip pendek" },
+              step3_searchQuery: { type: "STRING", description: "Langkah 3: Kata kunci efektif untuk mencari video kajian lengkapnya di YouTube" },
+              step4_dalil: { type: "STRING", description: "Langkah 4: Penjelasan lengkap ayat Al-Qur'an, hadis, perawi, dan derajat/status sanadnya (Sahih/Hasan/Dhaif/Maudhu')" },
+              step4_scholarly: { type: "STRING", description: "Langkah 4: Rujukan kitab, pendapat ulama, perbandingan mazhab, atau fatwa resmi yang relevan" },
+              waSummary: { type: "STRING", description: "Ringkasan sopan siap salin ke grup WhatsApp keluarga diawali salam dan diakhiri '(Sumber: TabayyunHub)'" }
+            },
+            required: [
+              "headline", "statusLabel", "sanadBadge", "dalilSourceLabel", "arabicText", "translationText",
+              "step1_analysis", "step1_bias", "step2_analysis", "step2_bias",
+              "step3_context", "step3_searchQuery", "step4_dalil", "step4_scholarly", "waSummary"
+            ]
+          }
+        }
+      };
+
+      try {
+        const result = await fetchGeminiWithBackoff(apiUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!text) throw new Error("Empty response");
+        return JSON.parse(text);
+      } catch (err) {
+        return buildLocalSmartFallback(videoUrl, extraNotes, urlMeta);
+      }
+    }
+
+    // 7. ARCHIVE CARDS RENDERER
+    function renderArchiveCards() {
+      const grid = document.getElementById("archive-cards-grid");
+      if (!grid) return;
+
+      const filtered = curatedCases.filter(item => {
+        const matchesCat = activeArchiveCat === "Semua" || item.category === activeArchiveCat;
+        const term = archiveSearchTerm.trim().toLowerCase();
+        const matchesSearch =
+          !term ||
+          item.title.toLowerCase().includes(term) ||
+          item.summary.toLowerCase().includes(term) ||
+          item.category.toLowerCase().includes(term) ||
+          item.platform.toLowerCase().includes(term);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white border border-sand-200 rounded-3xl p-8 text-center">
+            <p class="font-bold text-sage-900 text-base">Belum ada studi kasus yang cocok dengan kata kunci tersebut.</p>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">Coba kata kunci lain atau tempel tautan videonya langsung di kolom analisis di atas.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(item => {
+          const badgeStyle =
+            item.category === "Sanad Lemah / Palsu"
+              ? "bg-amberwarm-100 text-amberwarm-700"
+              : item.category === "Beda Pendapat Mazhab"
+                ? "bg-sage-100 text-sage-900"
+                : "bg-sand-100 text-stone-700";
+
+          return `
+            <article class="bg-white/95 border border-sand-200 hover:border-sage-600/60 rounded-3xl p-5 sm:p-6 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="px-3 py-1 rounded-full text-[11px] font-extrabold ${badgeStyle}">${item.category}</span>
+                  <span class="text-[11px] font-semibold text-stone-400">${item.platform}</span>
+                </div>
+                <h3 class="font-bold text-base sm:text-lg text-sage-900 leading-snug mb-2">${item.title}</h3>
+                <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${item.summary}</p>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-sand-100 flex items-center justify-between gap-3">
+                <span class="text-[11px] font-medium text-stone-500 truncate">${item.dalilSourceLabel}</span>
+                <button
+                  type="button"
+                  onclick="loadCaseIntoWorkspace(${item.id})"
+                  class="shrink-0 px-4 py-2 rounded-full bg-sage-900 hover:bg-sage-800 text-white text-xs font-bold transition-colors"
+                >
+                  Bedah Kasus →
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function loadCaseIntoWorkspace(id) {
+      const item = curatedCases.find(c => c.id === id);
+      if (!item) return;
+
+      document.getElementById("video-url-input").value = item.sampleUrl;
+      document.getElementById("claim-input").value = item.title.replace(/[“”]/g, "");
+      updateUrlDetectionUI();
+
+      renderAnalysisToWorkspace(
+        { ...item, headline: item.title },
+        `Studi Kasus Arsip • ${item.platform}`
+      );
+      document.getElementById("workspace-container").scrollIntoView({ behavior: "smooth", block: "start" });
+      showToast("Link & studi kasus dimuat ke ruang kerja 4 Langkah Tabayyun.");
+    }
+
+    // 8. INITIALIZE EVENT LISTENERS
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+      renderArchiveCards();
+
+      const urlInput = document.getElementById("video-url-input");
+      urlInput.addEventListener("input", updateUrlDetectionUI);
+
+      document.getElementById("clear-url-btn").addEventListener("click", () => {
+        urlInput.value = "";
+        document.getElementById("claim-input").value = "";
+        updateUrlDetectionUI();
+        urlInput.focus();
+      });
+
+      // Step Tab Clicks
+      document.querySelectorAll(".step-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const stepNum = parseInt(btn.getAttribute("data-step-tab"), 10);
+          switchStepTab(stepNum);
+        });
+      });
+
+      // Quick-Try Demo Chips
+      document.querySelectorAll(".sample-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          urlInput.value = chip.getAttribute("data-url");
+          document.getElementById("claim-input").value = chip.getAttribute("data-claim");
+          updateUrlDetectionUI();
+          document.getElementById("tabayyun-form").dispatchEvent(new Event("submit"));
+        });
+      });
+
+      // Main Form Submit
+      const form = document.getElementById("tabayyun-form");
+      const submitBtn = document.getElementById("submit-tabayyun-btn");
+      const loadingEl = document.getElementById("workspace-loading");
+      const tabsBar = document.getElementById("steps-tabs-bar");
+      const panelsWrapper = document.getElementById("steps-panels-wrapper");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const videoUrl = urlInput.value.trim();
+        const extraNotes = document.getElementById("claim-input").value.trim();
+
+        if (!videoUrl) return;
+
+        const urlMeta = parseVideoUrlMetadata(videoUrl);
+
+        submitBtn.disabled = true;
+        tabsBar.classList.add("hidden");
+        panelsWrapper.classList.add("hidden");
+        loadingEl.classList.remove("hidden");
+
+        const analysisData = await runTabayyunUrlAnalyzer(videoUrl, extraNotes, urlMeta);
+
+        loadingEl.classList.add("hidden");
+        tabsBar.classList.remove("hidden");
+        panelsWrapper.classList.remove("hidden");
+        submitBtn.disabled = false;
+
+        renderAnalysisToWorkspace(
+          analysisData,
+          `Platform: ${urlMeta.platform} • Tautan Terverifikasi`
+        );
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+        showToast(`Pembahasan & dalil video ${urlMeta.platform} berhasil dibedah!`);
+      });
+
+      // Archive Search & Category Filters
+      document.getElementById("archive-search-input").addEventListener("input", (e) => {
+        archiveSearchTerm = e.target.value;
+        renderArchiveCards();
+      });
+
+      document.querySelectorAll(".archive-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeArchiveCat = btn.getAttribute("data-archive-cat");
+          document.querySelectorAll(".archive-filter-btn").forEach(b => {
+            b.className = "archive-filter-btn px-3.5 py-2 rounded-full bg-white border border-sand-200 text-stone-600 hover:border-sage-700 text-xs font-bold transition-colors";
+          });
+          btn.className = "archive-filter-btn active px-3.5 py-2 rounded-full bg-sage-900 text-white text-xs font-bold transition-colors";
+          renderArchiveCards();
+        });
+      });
+
+      // Pause Modal Controls
+      document.getElementById("open-pause-modal-btn").addEventListener("click", openPauseModal);
+      document.getElementById("close-pause-modal-btn").addEventListener("click", closePauseModal);
+      document.getElementById("pause-modal").addEventListener("click", (e) => {
+        if (e.target.id === "pause-modal") closePauseModal();
+      });
+
+      // Copy Polite WhatsApp Summary
+      document.getElementById("copy-wa-summary-btn").addEventListener("click", () => {
+        copySafely(currentWaText, "Penjelasan santun berhasil disalin! Siap ditempel ke grup WhatsApp.");
+      });
+
+      // Global Helpers
+      window.switchStepTab = switchStepTab;
+      window.loadCaseIntoWorkspace = loadCaseIntoWorkspace;
+    });
+  </script>
+</body>
+</html>
